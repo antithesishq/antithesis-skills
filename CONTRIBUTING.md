@@ -1,5 +1,10 @@
 # Contributing
 
+> [!WARNING]
+> This repository has been superseded by the [antithesis plugin](https://github.com/antithesishq/antithesis-plugin) and **is no longer accepting outside contributions**. Pull requests from outside contributors will be closed without review. Bug reports for the skills here are still accepted; please contribute to the [plugin repository](https://github.com/antithesishq/antithesis-plugin) instead.
+>
+> The rest of this document is kept for maintainers.
+
 ## Local development setup
 
 To work on these skills, use `make install-dev` to symlink them into your Claude and Codex skills directory.

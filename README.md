@@ -1,5 +1,8 @@
 # antithesis-skills
 
+> [!WARNING]
+> **This repository has been superseded by the [antithesis plugin](https://github.com/antithesishq/antithesis-plugin)** and is no longer accepting outside contributions. Pull requests from outside contributors will be closed without review. Use the plugin for all new work. Bug reports for the skills in this repository are still welcome [here](https://github.com/antithesishq/antithesis-skills/issues); send feature requests to the [plugin's issue tracker](https://github.com/antithesishq/antithesis-plugin/issues).
+
 An experimental collection of Antithesis skills for AI agents.
 
 > [!IMPORTANT]
@@ -36,7 +39,7 @@ These skills are experiments. They may change shape, move into the plugin, or be
 `antithesis-review-inputs` reviews a workload's input generation for state space exploration — how well it uses randomness to drive the system under test into diverse regions of behavior. Useful when a workload isn't finding bugs and you want to understand whether its input generation is limiting what Antithesis can explore, or as a periodic health check on existing workloads.
 
 > [!NOTE]
-> LLMs are inherently non-deterministic, so these skills may not work perfectly with your AI. Please [file issues](https://github.com/antithesishq/antithesis-skills/issues) and submit PRs as you come across ways to improve them. Report problems with the `/antithesis` skill itself on the [plugin's issue tracker](https://github.com/antithesishq/antithesis-plugin/issues).
+> LLMs are inherently non-deterministic, so these skills may not work perfectly with your AI. Please [file issues](https://github.com/antithesishq/antithesis-skills/issues) as you come across problems with these skills. Report problems with the `/antithesis` skill itself on the [plugin's issue tracker](https://github.com/antithesishq/antithesis-plugin/issues).
 
 ## Starter prompts
 
@@ -160,4 +163,6 @@ To update: `npx skills update`. To uninstall: `npx skills remove` and select the
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and validation commands.
+This repository has been superseded by the [antithesis plugin](https://github.com/antithesishq/antithesis-plugin) and no longer accepts outside contributions. Bug reports for the skills here are still accepted; please direct ideas and contributions to the plugin repository instead.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) documents development setup and validation commands for maintainers.
