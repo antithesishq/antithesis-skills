@@ -1,5 +1,10 @@
 # Repository Guidelines
 
+This repository has been superseded by the
+[antithesis plugin](https://github.com/antithesishq/antithesis-plugin) and no
+longer accepts outside contributions. New skills and features belong in the
+plugin repository.
+
 ## Project Structure & Module Organization
 
 This repository is organized as a set of AI skills plus validation tooling.
